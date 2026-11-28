@@ -1448,7 +1448,7 @@ if (!supabase || !ownerEmail) {
                   <h2 className="mt-3 text-xl font-extrabold">{exp.role}</h2>
                   <p className="mt-0.5 text-sm font-bold text-emerald-600">{exp.company}</p>
                   <ul className="mt-4 space-y-2 text-sm text-slate-500">
-                    {exp.responsibilities.map((pt, idx) => (
+                    {exp.responsibilities.map((pt: string, idx: number) => (
                       <li key={idx} className="flex items-start gap-2">
                         <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-teal-600" />
                         <span>{pt}</span>
