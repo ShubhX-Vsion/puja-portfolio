@@ -1,0 +1,60 @@
+:root {
+  --color-deep-teal: #0F766E;
+  --color-emerald: #059669;
+  --color-turquoise: #14B8A6;
+  --color-mint: #CCFBF1;
+  --color-dark-navy: #0F172A;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.shubhx-bg-mesh {
+  background-color: #f0fdfa;
+  background-image:
+    radial-gradient(at 12% 10%, rgba(15, 118, 110, 0.14) 0px, transparent 50%),
+    radial-gradient(at 88% 14%, rgba(5, 150, 105, 0.13) 0px, transparent 50%),
+    radial-gradient(at 78% 72%, rgba(20, 184, 166, 0.14) 0px, transparent 50%),
+    radial-gradient(at 18% 82%, rgba(204, 251, 241, 0.65) 0px, transparent 50%);
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(1deg);
+  }
+}
+
+@keyframes fadeUpSmooth {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 5.5s ease-in-out infinite;
+}
+
+.animate-float-delayed {
+  animation: floatSlow 6.5s ease-in-out 1.8s infinite;
+}
+
+.animate-fade-up {
+  animation: fadeUpSmooth 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-slow,
+  .animate-float-delayed,
+  .animate-fade-up {
+    animation: none !important;
+  }
+}
